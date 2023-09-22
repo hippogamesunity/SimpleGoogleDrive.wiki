@@ -23,7 +23,7 @@ I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (E
 You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps descrived in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). After obtaining an access token you can start using Google Drive API.
 
 ### Self-check
-* You've created Google credentials with the scope `https://www.googleapis.com/auth/drive`
+* You've created Google credentials with Google Drive API scope (`https://www.googleapis.com/auth/drive`)
 * You can sign in with Google and obtaint an access token with Google Drive API scope (press `Sign-in` in the `Examples` scene)
 
 ### Google Drive API
