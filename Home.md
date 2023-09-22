@@ -20,7 +20,7 @@ I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (E
 * WebGL apps need to be restarted when performing Google auth
 
 ### Simple Google Sign-In
-You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps descrived in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). After obtaining an access token you can start using Google Drive API.
+You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps described in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). After obtaining an access token you can start using Google Drive API.
 
 ### Self-check
 * You've created Google credentials with Google Drive API scope (`https://www.googleapis.com/auth/drive`)
