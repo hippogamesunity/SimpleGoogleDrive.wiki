@@ -24,7 +24,7 @@ You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and 
 
 ### Self-check
 * You've created Google credentials with Google Drive API scope (`https://www.googleapis.com/auth/drive`)
-* You can sign in with Google and obtaint an access token with Google Drive API scope (press `Sign-in` in the `Examples` scene)
+* You can sign in with Google and obtain an access token (press `Sign-in` in the `Examples` scene)
 
 ### Google Drive API
 Your entry point is `GoogleDrive` class. It contains core functions to work with Google Drive API. `GoogleDriveExtensions` provides extra methods that can't be related to core functions. The asset includes examples for all basic actions, just refer to `Examples` scene and scripts inside the `Examples` folder.
