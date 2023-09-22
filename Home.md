@@ -5,7 +5,7 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 
 ### Features
 * Cross-platform (Android, iOS, macOS, Windows, UWP, WebGL)
-* Simple code
+* Simple and flexible code
 * Easy to learn with a lot of examples
 
 ### Background
