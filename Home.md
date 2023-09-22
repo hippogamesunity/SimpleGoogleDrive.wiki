@@ -10,7 +10,7 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 
 ### Background
 I'm a developer of **Pixel Studio**, a cross-platform drawing app. I use Google Drive to allow users to sync their files across different platforms.
-I was using **Unity Google Drive**, a free asset made by Artyom Sovetnikov (Elring). Finally, I decided to make my own asset, with blackjack and hookers, of course. And stop using **Unity Google Drive**. There are a lot of reasons:
+I was using **Unity Google Drive** before, a free asset made by Artyom Sovetnikov (Elring). Finally, I decided to make my own asset, with blackjack and hookers, of course. And stop using **Unity Google Drive**. There are a lot of reasons:
 * The project is abandoned, the developer doesn't fix issues (they are auto closed by the bot)
 * Very complicated and confusing code, high entry threshold
 * Complicated authorization setup
