@@ -31,7 +31,7 @@ Your entry point is `GoogleDrive` class. It contains core functions to work with
 
 ### Next steps
 * Write a review on the Asset Store =)
-* Send your app for review in `Google Cloud > APIs & Services > OAuth consent screen`. Google Drive API is a restricted scope, so your app will be limited (OAuth consent screen warning + OAuth user cap). It's not so easy as you may think, so be patient.
+* Send your app for review in `Google Cloud > APIs & Services > OAuth consent screen`. Google Drive API is a restricted scope, so your app will be limited without approval by Google (OAuth consent screen warning + OAuth user cap). It's not so easy as you may think, so be patient.
 
 ### Links
 * [Simple Google Sign-In](http://u3d.as/32YE)
