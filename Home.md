@@ -17,6 +17,7 @@ I was using **Unity Google Drive** before, a free asset made by Artyom Sovetniko
 * Native plugins and 3rd party libraries
 * Strict mapping to Google Drive API, it's hard to modify or extend the code
 * No support for Universal Windows Platform (UWP) due to outdated authorization method
+* WebGL apps need to be restarted when performing Google auth
 
 ### Simple Google Sign-In
 You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps descrived in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). After obtaining an access token you can start using Google Drive API.
