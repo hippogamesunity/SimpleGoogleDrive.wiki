@@ -1,4 +1,7 @@
-Welcome to the **Simple Google Drive** wiki! The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So let's start!
+Welcome to the **Simple Google Drive** wiki!
+
+### About
+The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So let's start!
 
 ### Features
 * Cross-platform (Android, iOS, macOS, Windows, UWP, WebGL)
@@ -7,7 +10,13 @@ Welcome to the **Simple Google Drive** wiki! The asset consists of 2 parts: Goog
 
 ### Background
 I'm a developer of Pixel Studio, a cross-platform drawing app. I use Google Drive to allow users to sync their files across different platforms.
-I was using **Unity Google Drive**, a free asset made by Artyom Sovetnikov (Elring).I find it very complicated and having high entry threshold. Moreover, the project is abandoned.
+I was using **Unity Google Drive**, a free asset made by Artyom Sovetnikov (Elring). Finally, I decided to make my own asset, with blackjack and hookers, of course. And stop using **Unity Google Drive**. There are a lot of reasons:
+* The project is abandoned, the developer doesn't fix issues (they are auto closed by the bot)
+* Very complicated and confusing code, high entry threshold
+* Complicated authorization setup
+* Native plugins and 3rd party libraries
+* Strict mapping to Google Drive API, it's hard to modify or extend the code
+* No support for Universal Windows Platform (UWP) due to outdated authorization method
 
 ### Simple Google Sign-In
 You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps descrived in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). After obtaining an access token you can start using Google Drive API.
