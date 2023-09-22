@@ -22,8 +22,16 @@ I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (E
 ### Simple Google Sign-In
 You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps descrived in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). After obtaining an access token you can start using Google Drive API.
 
+### Self-check
+* You've created Google credentials with the scope `https://www.googleapis.com/auth/drive`
+* You can sign in with Google and obtaint an access token with Google Drive API scope (press `Sign-in` in the `Examples` scene)
+
 ### Google Drive API
 Your entry point is `GoogleDrive` class. It contains core functions to work with Google Drive API. `GoogleDriveExtensions` provides extra methods that can't be related to core functions. The asset includes examples for all basic actions, just refer to `Examples` scene and scripts inside the `Examples` folder.
+
+### Next steps
+* Write a review on the Asset Store =)
+* Send your app for review in `Google Cloud > APIs & Services > OAuth consent screen`. Google Drive API is a restricted scope, so your app will be limited (OAuth consent screen warning + OAuth user cap). It's not so easy as you may think, so be patient.
 
 ### Links
 * [Simple Google Sign-In](http://u3d.as/32YE)
