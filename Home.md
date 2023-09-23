@@ -9,6 +9,7 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Easy to learn with a lot of examples
 
 ### Notes
+* Google Drive does NOT behave like your local file system! File and folder names need not be unique, even at a given level of the hierarchy. This means that a single path can describe multiple files.
 * Google Drive operates with entities called `File`. This can be a file, a folder or a Google Workspace document (Google Docs, Sheets, and Slides). Each file has a MIME type. For example, folders are files with MIME type `application/vnd.google-apps.folder` and Google Sheets have MIME type `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`.
 * Google Drive has a hierarchical structure where each file has a parent, and the root folder has ID `root`.
 * Google Drive API doesn't support paths as we used to work with in Android or Windows, so we have to implement path resolving by iterating through parents and childs (if we want to operate with paths, of course).
