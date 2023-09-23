@@ -8,6 +8,11 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Simple and flexible code
 * Easy to learn with a lot of examples
 
+### Notes
+* Google Drive operates with entities called `File`. This can be a file, folder or Google Workspace document (Google Docs, Sheets, and Slides). Each file has a MIME type, for example folders are files with MIME type `application/vnd.google-apps.folder` and Google Sheets have MIME type `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`.
+* Google Drive has a hierarchical structure where each file has a parent, and the root folder has ID `root`.
+* Google Drive API doesn't support paths as we used to work with in Android or Windows, so we have to implement path resolving by iterating through parents and childs (if we want to operate with paths, of course).
+
 ### Background
 I'm a developer of Pixel Studio, a cross-platform drawing app. I use Google Drive to allow users to sync their files across different platforms.
 I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (Elring). Finally, I decided to make my own asset, with blackjack and hookers, of course. And stop using Unity Google Drive. There are a lot of reasons:
