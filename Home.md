@@ -13,17 +13,6 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Google Drive has a hierarchical structure where each file has a parent, and the root folder has ID `root`.
 * Google Drive API doesn't support paths as we used to work with in Android or Windows, so we have to implement path resolving by iterating through parents and childs (if we want to operate with paths, of course).
 
-### Background
-I'm a developer of Pixel Studio, a cross-platform drawing app. I use Google Drive to allow users to sync their files across different platforms.
-I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (Elring). Finally, I decided to make my own asset, with blackjack and hookers, of course. And stop using Unity Google Drive. There are a lot of reasons:
-* The project is abandoned, the developer doesn't fix issues (they are auto closed by the bot)
-* Very complicated and confusing code, high entry threshold
-* Complicated authorization setup
-* Native plugins and 3rd party libraries
-* Strict mapping to Google Drive API, it's hard to modify or extend the code
-* No support for Universal Windows Platform (UWP) due to outdated authorization method
-* WebGL apps need to be restarted when performing Google auth
-
 ### Simple Google Sign-In
 You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps described in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). After obtaining an access token you can start using Google Drive API.
 
@@ -37,6 +26,17 @@ Your entry point is `GoogleDrive` class. It contains core functions to work with
 ### Next steps
 * Write a review on the Asset Store =)
 * Send your app for review in `Google Cloud > APIs & Services > OAuth consent screen`. Google Drive API is a restricted scope, so your app will be limited without approval by Google (OAuth consent screen warning + OAuth user cap). It's not so easy as you may think, so be patient.
+
+### Background
+I'm a developer of Pixel Studio, a cross-platform drawing app. I use Google Drive to allow users to sync their files across different platforms.
+I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (Elring). Finally, I decided to make my own asset, with blackjack and hookers, of course. And stop using Unity Google Drive. There are a lot of reasons:
+* The project is abandoned, the developer doesn't fix issues (they are auto closed by the bot)
+* Very complicated and confusing code, high entry threshold
+* Complicated authorization setup
+* Native plugins and 3rd party libraries
+* Strict mapping to Google Drive API, it's hard to modify or extend the code
+* No support for Universal Windows Platform (UWP) due to outdated authorization method
+* WebGL apps need to be restarted when performing Google auth
 
 ### Links
 * [Simple Google Sign-In](http://u3d.as/32YE)
