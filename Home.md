@@ -18,8 +18,10 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps described in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). IMPORTANT! Add the following access scope: `https://www.googleapis.com/auth/drive` in `Google Cloud > APIs & Services > OAuth consent screen`. After obtaining a valid access token you can start using Google Drive API.
 
 ### Self-check
-1. You've created Google credentials with Google Drive API scope (`https://www.googleapis.com/auth/drive`).
-2. You can sign in with Google and obtain an access token (press `Sign-in` in the `Examples` scene). You'll see the warning 'This app isn't verified' when signing in to Google, it's because your app uses a restricted scope and wasn't reviewed by Google. It's ok, just press `Advanced` to continue.
+1. You've imported BOTH assets: Simple Google Sign-In and Simple Google Drive.
+2. You've created Google credentials with Google Drive API scope (`https://www.googleapis.com/auth/drive`).
+3. You've changed credentials in `SimpleGoogleSignIn/Resources/Settings`
+4. You can sign in with Google and obtain an access token (press `Sign-in` in the `Examples` scene). You'll see the warning 'This app isn't verified' when signing in to Google, it's because your app uses a restricted scope and wasn't reviewed by Google. It's ok, just press `Advanced` to continue.
 
 ### Google Drive API
 Your entry point is `GoogleDrive` class. It contains core functions to work with Google Drive API. `GoogleDriveExtensions` provides extra methods that can't be related to core functions. The asset includes examples for all basic actions, just refer to `Examples` scene and scripts inside the `Examples` folder.
