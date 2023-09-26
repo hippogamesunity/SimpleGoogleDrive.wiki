@@ -20,7 +20,7 @@ You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and 
 
 ### Scopes (choose one)
 * `https://www.googleapis.com/auth/drive.appdata` (preferred) allows to work with the app folder only. This is a non-sensitive scope and your app doesn't require to be validated by Google. The application data folder is a special hidden folder that your app can use to store application-specific data, such as configuration files. The application data folder is automatically created when you attempt to create a file in it. Use this folder to store any files that the user shouldn't directly interact with. This folder is only accessible by your application and its contents are hidden from the user and from other Drive apps. Root folder ID is `appDataFolder`. With this scope, you can't work with `Trash` or other locations except the app folder. More info: [Store application-specific data](https://developers.google.com/drive/api/guides/appdata).
-* `https://www.googleapis.com/auth/drive` allows to see, edit, create, and delete all Google Drive files avaialble for the current user. This is a restricted scope and your app should be validated by Google (`Google Cloud > APIs & Services > OAuth consent screen`). The root folder is `My Drive` with ID `root`.
+* `https://www.googleapis.com/auth/drive` allows to see, edit, create, and delete all Google Drive files avaialble for the current user. This is a **restricted scope**, so your app should be validated by Google (`Google Cloud > APIs & Services > OAuth consent screen`). The root folder is `My Drive` with ID `root`.
 
 ### Self-check
 1. You've imported BOTH assets: Simple Google Sign-In and Simple Google Drive.
