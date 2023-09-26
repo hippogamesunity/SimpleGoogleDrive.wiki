@@ -18,6 +18,10 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 ### Simple Google Sign-In
 You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps described in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). IMPORTANT! Add the following access scope: `https://www.googleapis.com/auth/drive` in `Google Cloud > APIs & Services > OAuth consent screen`. After obtaining a valid access token you can start using Google Drive API.
 
+### Choose a scope
+* `https://www.googleapis.com/auth/drive` allows see, edit, create, and delete all Google Drive files avaialble for users. This is a restricted scope and your app should be validated by Google (`Google Cloud > APIs & Services > OAuth consent screen`). The root folder is `My Drive` with ID `root`.
+* `https://www.googleapis.com/auth/drive.appdata` allows to work with app folder only. This is a non-sensitive scope and your doesn't requires validation by Google. The application data folder is a special hidden folder that your app can use to store application-specific data, such as configuration files. The application data folder is automatically created when you attempt to create a file in it. Use this folder to store any files that the user shouldn't directly interact with. This folder is only accessible by your application and its contents are hidden from the user and from other Drive apps.
+
 ### Self-check
 1. You've imported BOTH assets: Simple Google Sign-In and Simple Google Drive.
 2. You've created Google credentials with Google Drive API scope (`https://www.googleapis.com/auth/drive`).
