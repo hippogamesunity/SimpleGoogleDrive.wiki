@@ -16,9 +16,9 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Google Drive file names are case sensitive, unlike File System names for most platforms.
 
 ### Simple Google Sign-In
-You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps described in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). IMPORTANT! Add the following access scope: `https://www.googleapis.com/auth/drive` in `Google Cloud > APIs & Services > OAuth consent screen`. After obtaining a valid access token you can start using Google Drive API.
+You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and follow setup steps described in [Wiki](https://github.com/hippogamesunity/SimpleGoogleSignIn/wiki). IMPORTANT! Add Google Drive API access scope on `Google Cloud > APIs & Services > OAuth consent screen`. After obtaining a valid access token you can start using Google Drive API.
 
-### Choose a scope
+### Scopes
 * `https://www.googleapis.com/auth/drive` allows see, edit, create, and delete all Google Drive files avaialble for users. This is a restricted scope and your app should be validated by Google (`Google Cloud > APIs & Services > OAuth consent screen`). The root folder is `My Drive` with ID `root`.
 * `https://www.googleapis.com/auth/drive.appdata` allows to work with app folder only. This is a non-sensitive scope and your doesn't requires validation by Google. The application data folder is a special hidden folder that your app can use to store application-specific data, such as configuration files. The application data folder is automatically created when you attempt to create a file in it. Use this folder to store any files that the user shouldn't directly interact with. This folder is only accessible by your application and its contents are hidden from the user and from other Drive apps.
 
@@ -35,7 +35,7 @@ Your entry point is `GoogleDrive` class. It contains core functions to work with
 * Write a review on the Asset Store =)
 * Remove debug logs with sensitive data (like access tokens), set `GoogleDrive.DebugLog = false`
 * Add new functions by extending `GoogleDrive` and `GoogleDriveExtensions` (or contact me for updating/extending the asset)
-* Send your app for review in `Google Cloud > APIs & Services > OAuth consent screen`. Google Drive API is a restricted scope, so your app will be limited without approval by Google (OAuth consent screen warning + OAuth user cap). It's not so easy as you may think, so be patient.
+* Send your app for review if you use the restricted scope `https://www.googleapis.com/auth/drive`. It's not so easy as you may think, so be patient.
 
 ### Background
 I'm a developer of Pixel Studio, a cross-platform drawing app. I use Google Drive to allow users to sync their files across different platforms.
