@@ -1,3 +1,6 @@
+XML documentation is provided for all public classes and methods, just check code.
+Refer to `Examples` for most common scenarios.
+
 ### GoogleDrive
 * `public GoogleDrive(string accessToken)` Creates an instance of GoogleDrive with an access token provided.
 * `public async Task<Response<T>> Execute<T>(string method, string request, WWWForm formData = null, string jsonData = null, byte[] binaryData = null, bool upload = false)` A generic method to execute requests to Google Drive API.
@@ -13,3 +16,10 @@
 * `public async Task<Response<GoogleDriveFile>> GetFile(string fileId, string fields = null)` Gets a file with fields specified.
 * `public async Task<Response<byte[]>> DownloadFile(string fileId)` Downloads a file.
 * `public async Task<Response<byte[]>> ExportFile(string fileId, string mimeType)` Exports a Google Workspace document to the requested MIME type and returns exported byte content. Note that the exported content is limited to 10MB.
+
+### GoogleDriveExtensions
+* `public static async Task<Response<GoogleDriveFile>> GetRoot(this GoogleDrive drive, string fields = null)` Returns the root folder on Google Drive.
+* `public static async Task<Response<GoogleDriveFile>> CreateFileByPath(this GoogleDrive drive, string path, byte[] content)` Creates a file on Google Drive by a given path.
+* `public static async Task<Response<GoogleDriveFile>> CreateFolderByPath(this GoogleDrive drive, string path)` Creates a folder on Google Drive by a given path.
+* `public static async Task<Response<GoogleDriveFile>> FindFolderByPath(this GoogleDrive drive, string path)` Finds a folder on Google Drive by a given path.
+* `public static async Task<Response<GoogleDriveFile>> FindFileByPath(this GoogleDrive drive, string path)` Finds a file on Google Drive by a given path.
