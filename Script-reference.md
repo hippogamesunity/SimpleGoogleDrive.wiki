@@ -23,3 +23,10 @@ Refer to `Examples` for most common scenarios.
 * `public static async Task<Response<GoogleDriveFile>> CreateFolderByPath(this GoogleDrive drive, string path)` Creates a folder on Google Drive by a given path.
 * `public static async Task<Response<GoogleDriveFile>> FindFolderByPath(this GoogleDrive drive, string path)` Finds a folder on Google Drive by a given path.
 * `public static async Task<Response<GoogleDriveFile>> FindFileByPath(this GoogleDrive drive, string path)` Finds a file on Google Drive by a given path.
+
+### GoogleDrivePathMasterExperimental
+* `public static async Task<GoogleDrivePathMasterExperimental> CreateInstance(GoogleDrive drive, DrivePath scopeFolder = null)` Creates an instance of GoogleDrivePathMaster.
+* `public async Task<GoogleDriveFile> CreateFileByPath(DrivePath path, byte[] content)` Creates a file on Google Drive by a given path.
+* `public async Task<GoogleDriveFile> CreateFolderByPath(DrivePath path)` Creates a folder on Google Drive by a given path.
+* `public async Task DeleteFileByPath(DrivePath path)` Deletes a file on Google Drive by a given path.
+* `public async Task SyncFolder(DrivePath drivePath, LocalPath localPath, Action<float> progress = null, List<string> ignoreLocalFolders = null)` Synchronizes a folder on Google Drive with a local folder in File System.
