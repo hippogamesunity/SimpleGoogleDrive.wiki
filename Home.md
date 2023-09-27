@@ -37,6 +37,9 @@ You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and 
 ### Google Drive API
 Your entry point is `GoogleDrive` class. It contains core functions to work with Google Drive API. `GoogleDriveExtensions` provides extra methods that can't be related to core functions. The asset includes examples for all basic actions, just refer to `Examples` scene and scripts inside the `Examples` folder.
 
+### Script reference
+XML documentation is provided for all public classes and methods, just check code.
+
 ### Next steps
 * Write a review on the Asset Store =)
 * Remove debug logs with sensitive data (like access tokens), set `GoogleDrive.DebugLog = false`
