@@ -8,6 +8,12 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Simple and flexible code
 * Easy to learn with a lot of examples
 
+### Skills required
+* Strong C# knowledge
+* LINQ basics
+* Async programming basics
+* Understanding [Google Drive API](https://developers.google.com/drive/api/reference/rest/v3)
+
 ### Notes / Did you know?
 * Google Drive does NOT behave like your local file system! File and folder names need not be unique, even at a given level of the hierarchy. This means that a single path can describe multiple files.
 * Google Drive operates with entities called `File`. This can be a file, a folder or a Google Workspace document (Google Docs, Sheets, and Slides). Each file has a MIME type. For example, folders are files with MIME type `application/vnd.google-apps.folder` and Google Sheets have MIME type `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`.
