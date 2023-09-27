@@ -1,5 +1,4 @@
-XML documentation is provided for all public classes and methods, just check code.
-Refer to `Examples` for most common scenarios.
+XML documentation is provided for all public classes and methods, just check code. Refer to `Examples` for most common scenarios.
 
 ### GoogleDrive
 * `public GoogleDrive(string accessToken)` Creates an instance of GoogleDrive with an access token provided.
