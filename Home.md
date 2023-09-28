@@ -32,7 +32,7 @@ You need to purchase and import [Simple Google Sign-In](http://u3d.as/32YE) and 
 - [x] You've imported BOTH assets: Simple Google Sign-In and Simple Google Drive.
 - [x] You've created Google credentials with Google Drive API scope.
 - [x] You've changed credentials in `SimpleGoogleDrive/Resources/GoogleAuthSettings`.
-- [x] You can sign in with Google and obtain an access token (press `Sign-in` in the `Examples` scene). You may see the warning `This app isn't verified` when signing in to Google, it's because your app uses a restricted scope and wasn't reviewed by Google. It's ok, just press `Advanced` to continue.
+- [x] You can sign in with Google and obtain an access token (press `Sign in` in the `Examples` scene). You may see the warning `This app isn't verified` when signing in to Google, it's because your app uses a restricted scope and wasn't reviewed by Google. It's ok, just press `Advanced` to continue.
 
 ### Google Drive API
 Your entry point is `GoogleDrive` class. It contains core functions to work with Google Drive API. `GoogleDriveExtensions` provides extra methods that can't be related to core functions. The asset includes examples for all basic actions, just refer to `Examples` scene and scripts inside the `Examples` folder.
