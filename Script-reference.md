@@ -22,6 +22,8 @@ XML documentation is provided for all public classes and methods, just check cod
 * `public static async Task<Response<GoogleDriveFile>> CreateFolderByPath(this GoogleDrive drive, string path)` Creates a folder on Google Drive by a given path.
 * `public static async Task<Response<GoogleDriveFile>> FindFolderByPath(this GoogleDrive drive, string path)` Finds a folder on Google Drive by a given path.
 * `public static async Task<Response<GoogleDriveFile>> FindFileByPath(this GoogleDrive drive, string path)` Finds a file on Google Drive by a given path.
+* `public static async Task<Response<string>> MoveFileToTrashByPath(this GoogleDrive drive, string path)` Moves a file to the trash by a given path.
+* `public static async Task<Response<string>> DeleteFileByPath(this GoogleDrive drive, string path)` Deletes a file by a given path.
 
 ### GoogleDrivePathMasterExperimental
 * `public static async Task<GoogleDrivePathMasterExperimental> CreateInstance(GoogleDrive drive, DrivePath scopeFolder = null)` Creates an instance of GoogleDrivePathMaster.
