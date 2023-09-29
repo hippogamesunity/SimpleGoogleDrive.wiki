@@ -7,6 +7,8 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Cross-platform (Android, iOS, macOS, Windows, UWP, WebGL)
 * Simple and flexible code
 * Easy to learn with a lot of examples
+* 2-way folder synchronization implemented
+* Supports both `drive` and `drive.appdata` scopes
 
 ### Skills required
 * Strong C# knowledge
