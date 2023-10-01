@@ -9,6 +9,14 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Easy to learn with a lot of examples
 * 2-way folder synchronization implemented
 * Supports both `drive` and `drive.appdata` scopes
+* No native plugins and 3rd party libraries
+
+### Advantages over UnityGoogleDrive (free asset)
+* Active support
+* Simple and flexible code, easy to extend and modify
+* Simple authorization witn Simple Google Sign-In
+* SFSafariViewController implemented for iOS (required for passing App Store review)
+* Universal Windows Platform (UWP) support and better WebGL support
 
 ### Skills required
 * Strong C# knowledge
@@ -60,5 +68,5 @@ I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (E
 * WebGL apps need to be restarted when performing Google auth
 
 ### Links
-* [Simple Google Sign-In](http://u3d.as/32YE)
 * [Google Drive API](https://developers.google.com/drive/api/reference/rest/v3)
+* [Simple Google Sign-In](http://u3d.as/32YE)
