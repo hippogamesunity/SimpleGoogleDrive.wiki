@@ -11,20 +11,6 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Supports both `drive` and `drive.appdata` scopes
 * No native plugins and 3rd party libraries
 
-### Advantages over UnityGoogleDrive (a free asset)
-* Active support
-* Simple and fast integration to your project
-* Simple and flexible code (easy to learn, modify and extend)
-* More examples, including folder synchronization
-* Simple authorization witn Simple Google Sign-In
-* Better performance (caching + less calls to API for most scenarios)
-* Better error handling
-* Better security with AES encryption of sensitive data (UnityGoogleDrive stores access tokens in PlayerPrefs)
-* SFSafariViewController implemented for iOS (required for passing App Store review)
-* Universal Windows Platform (UWP) support and better WebGL support
-* No native plugins and 3rd party libs
-* Less build size
-
 ### Skills required
 * Strong C# knowledge
 * LINQ basics
@@ -62,6 +48,20 @@ Your entry point is `GoogleDrive` class. It contains core functions to work with
 * Remove debug logs with sensitive data (like access tokens), set `GoogleDrive.DebugLog = false`
 * Add new functions by extending `GoogleDrive` and `GoogleDriveExtensions` (or contact me for updating/extending the asset)
 * Send your app for review if you use the restricted scope `https://www.googleapis.com/auth/drive`. It's not so easy as you may think, so be patient.
+
+### Advantages over UnityGoogleDrive (a free asset)
+* Active support
+* Simple and fast integration to your project
+* Simple and flexible code (easy to learn, modify and extend)
+* More examples, including folder synchronization
+* Simple authorization witn Simple Google Sign-In
+* Better performance (caching + less calls to API for most scenarios)
+* Better error handling
+* Better security with AES encryption of sensitive data (UnityGoogleDrive stores access tokens in PlayerPrefs)
+* SFSafariViewController implemented for iOS (required for passing App Store review)
+* Universal Windows Platform (UWP) support and better WebGL support
+* No native plugins and 3rd party libs
+* Less build size
 
 ### Links
 * [Google Drive API](https://developers.google.com/drive/api/reference/rest/v3)
