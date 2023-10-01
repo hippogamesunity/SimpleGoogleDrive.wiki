@@ -14,6 +14,8 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 ### Advantages over UnityGoogleDrive (a free asset)
 * Active support
 * Simple and flexible code, easy to extend and modify
+* More examples, including folder synchronization
+* Better performance (less calls to API for most scenarios)
 * Simple authorization witn Simple Google Sign-In
 * SFSafariViewController implemented for iOS (required for passing App Store review)
 * Universal Windows Platform (UWP) support and better WebGL support
