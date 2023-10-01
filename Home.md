@@ -13,13 +13,17 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 
 ### Advantages over UnityGoogleDrive (a free asset)
 * Active support
-* Simple integration to your project
-* Simple and flexible code (easy to lear, modify and extend)
+* Simple and fast integration to your project
+* Simple and flexible code (easy to learn, modify and extend)
 * More examples, including folder synchronization
-* Better performance (less calls to API for most scenarios)
+* Better performance (caching + less calls to API for most scenarios)
+* Better error handling
+* Better security with AES encryption of sensitive data (UnityGoogleDrive stores access tokens in PlayerPrefs)
 * Simple authorization witn Simple Google Sign-In
 * SFSafariViewController implemented for iOS (required for passing App Store review)
 * Universal Windows Platform (UWP) support and better WebGL support
+* No native plugins and 3rd party libs
+* Less build size
 
 ### Skills required
 * Strong C# knowledge
@@ -58,17 +62,6 @@ Your entry point is `GoogleDrive` class. It contains core functions to work with
 * Remove debug logs with sensitive data (like access tokens), set `GoogleDrive.DebugLog = false`
 * Add new functions by extending `GoogleDrive` and `GoogleDriveExtensions` (or contact me for updating/extending the asset)
 * Send your app for review if you use the restricted scope `https://www.googleapis.com/auth/drive`. It's not so easy as you may think, so be patient.
-
-### Background
-I'm a developer of Pixel Studio, a cross-platform drawing app. I use Google Drive to allow users to sync their files across different platforms.
-I was using Unity Google Drive before, a free asset made by Artyom Sovetnikov (Elring). Finally, I decided to make my own asset, with blackjack and hookers, of course. And stop using Unity Google Drive. There are a lot of reasons:
-* The project is abandoned, the developer doesn't fix issues (they are auto closed by the bot)
-* Very complicated and confusing code, high entry threshold
-* Complicated authorization setup
-* Native plugins and 3rd party libraries
-* Strict mapping to Google Drive API, it's hard to modify or extend the code
-* No support for Universal Windows Platform (UWP) due to outdated authorization method
-* WebGL apps need to be restarted when performing Google auth
 
 ### Links
 * [Google Drive API](https://developers.google.com/drive/api/reference/rest/v3)
