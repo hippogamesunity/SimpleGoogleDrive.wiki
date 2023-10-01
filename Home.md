@@ -49,7 +49,7 @@ Your entry point is `GoogleDrive` class. It contains core functions to work with
 * Add new functions by extending `GoogleDrive` and `GoogleDriveExtensions` (or contact me for updating/extending the asset)
 * Send your app for review if you use the restricted scope `https://www.googleapis.com/auth/drive`. It's not so easy as you may think, so be patient.
 
-### Advantages over UnityGoogleDrive (a free asset)
+### Advantages over other assets
 * Active support
 * Simple and fast integration to your project
 * Simple and flexible code (easy to learn, modify and extend)
