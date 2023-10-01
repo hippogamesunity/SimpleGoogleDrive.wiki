@@ -11,7 +11,7 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Supports both `drive` and `drive.appdata` scopes
 * No native plugins and 3rd party libraries
 
-### Advantages over UnityGoogleDrive (free asset)
+### Advantages over UnityGoogleDrive (a free asset)
 * Active support
 * Simple and flexible code, easy to extend and modify
 * Simple authorization witn Simple Google Sign-In
