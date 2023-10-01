@@ -20,7 +20,7 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Better performance (caching + less calls to API for most scenarios)
 * Better error handling
 * Better security with AES encryption of sensitive data
-* SFSafariViewController implemented for iOS (required for passing App Store review)
+* SFSafariViewController implemented for iOS (required by App Store review)
 * Universal Windows Platform (UWP) support and better WebGL support
 * No native plugins and 3rd party libs
 * Less build size
