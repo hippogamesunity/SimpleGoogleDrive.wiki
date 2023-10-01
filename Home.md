@@ -16,10 +16,10 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 * Simple and fast integration to your project
 * Simple and flexible code (easy to learn, modify and extend)
 * More examples, including folder synchronization
+* Simple authorization witn Simple Google Sign-In
 * Better performance (caching + less calls to API for most scenarios)
 * Better error handling
 * Better security with AES encryption of sensitive data (UnityGoogleDrive stores access tokens in PlayerPrefs)
-* Simple authorization witn Simple Google Sign-In
 * SFSafariViewController implemented for iOS (required for passing App Store review)
 * Universal Windows Platform (UWP) support and better WebGL support
 * No native plugins and 3rd party libs
