@@ -28,6 +28,7 @@ The asset consists of 2 parts: Google Sign-in and use of Google Drive API. So le
 ### Skills required
 * Strong C# knowledge
 * LINQ basics
+* JSON basics (Newtonsoft.Json)
 * Async programming basics
 * Understanding [Google Drive API](https://developers.google.com/drive/api/reference/rest/v3)
 
